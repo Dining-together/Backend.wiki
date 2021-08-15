@@ -1,4 +1,4 @@
-<h1>회식모아</h1>
+<h1><a href="https://github.com/Dining-together/Backend/wiki">회식모아</a></h1>
 <h1>팀</h1>
 <ul>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%ED%8C%80#%ED%8C%80%EC%9B%90">팀원</a></li>
