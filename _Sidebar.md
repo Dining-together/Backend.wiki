@@ -31,3 +31,9 @@
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84#%EA%B8%B0%EB%8A%A5%EC%B2%98%EB%A6%AC%EB%8F%84">기능처리도</a></li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84#%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%95%EC%9D%98%EC%84%9C">테이블 정의서</a></li>
 </ul>
+<h1>API</h1>
+<ul>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Member-API">Member API</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Auction-API">Auction API</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Search-API">Search API</a></li>
+</ul>
