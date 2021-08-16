@@ -5,6 +5,13 @@
 <li><a href="https://github.com/Dining-together/Backend/wiki/%ED%8C%80#%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%ED%8C%80#%EA%B7%9C%EC%B9%99">규칙</a></li>
 </ul>
+<h1>프로젝트</h1>
+<ul>
+<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#프로젝트-소개">프로젝트 소개</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#추진배경-및-필요성">추진배경 및 필요성</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#특장점">특장점</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#기대효과">기대효과</a></li>
+</ul>
 <h1>요구사항 분석</h1>
 <ul>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C">요구사항 정의서</a></li>
