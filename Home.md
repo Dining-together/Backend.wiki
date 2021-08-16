@@ -1,4 +1,4 @@
-<h1>회식모아</h1>
+<h1><a href="https://github.com/Dining-together/Backend/wiki">회식모아</a></h1>
 <h1>팀</h1>
 <ul>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%ED%8C%80#%ED%8C%80%EC%9B%90">팀원</a></li>
@@ -8,7 +8,7 @@
 <h1>프로젝트</h1>
 <ul>
 <li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#프로젝트-소개">프로젝트 소개</a></li>
-<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#추진배경-및-필요성">추진배경 및 필요성</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#추진배경-및-필요성"></a>추진배경 및 필요성</li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#특장점">특장점</a></li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/프로젝트#기대효과">기대효과</a></li>
 </ul>
@@ -30,4 +30,10 @@
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84#%EC%97%94%ED%8B%B0%ED%8B%B0-%EA%B4%80%EA%B3%84%EB%8F%84">엔티티 관계도</a></li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84#%EA%B8%B0%EB%8A%A5%EC%B2%98%EB%A6%AC%EB%8F%84">기능처리도</a></li>
 <li><a href="https://github.com/Dining-together/Backend/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84#%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%95%EC%9D%98%EC%84%9C">테이블 정의서</a></li>
+</ul>
+<h1>API</h1>
+<ul>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Member-API">Member API</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Auction-API">Auction API</a></li>
+<li><a href="https://github.com/Dining-together/Backend/wiki/Search-API">Search API</a></li>
 </ul>
